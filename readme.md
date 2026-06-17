@@ -1,4 +1,4 @@
-# 🎓 Udemy Clone -- Full Stack Learning Platform
+#  Udemy Clone -- Full Stack Learning Platform
 
 A full-stack Udemy-style learning management system built with Spring
 Boot and React. This project simulates a real-world e-learning platform
@@ -7,7 +7,7 @@ and learn.
 
 ------------------------------------------------------------------------
 
-## 🚀 Tech Stack
+## Tech Stack
 
 ### Frontend
 
@@ -30,14 +30,14 @@ and learn.
 
 ------------------------------------------------------------------------
 
-## 🏗️ Architecture Overview
+##  Architecture Overview
 
 React Frontend ↓ (Axios / REST API) Spring Boot Backend ↓ (JPA /
 Hibernate) MySQL Database
 
 ------------------------------------------------------------------------
 
-## ✨ Features
+##  Features
 
 -   User authentication (Spring Security Principal-based login)
 -   Role base access control(Site Owner ,Teacher ,Student)
@@ -52,18 +52,22 @@ Hibernate) MySQL Database
 
 ------------------------------------------------------------------------
 
-## 📂 Project Structure
+##  Project Structure
 
-Udemy-clone/ ├── backend/ → Spring Boot REST API ├── frontend/ → React UI
-(Udemy Clone)
+Udemy-clone/ 
+                       ├── backend/ → Spring Boot REST API 
+                       ├── frontend/ → React UI
+
 
 ------------------------------------------------------------------------
 
-## ⚙️ How to Run This Project
+##  How to Run This Project
 
 ### Backend Setup
 
-cd backend mvn spring-boot:run
+cd backend
+mvn --version
+mvn spring-boot: run
 
 Backend runs on: http://localhost:8080
 
@@ -71,20 +75,24 @@ Backend runs on: http://localhost:8080
 
 ### Frontend Setup
 
-cd frontend npm install npm start
+cd frontend
+npm -v(11.13.0)
+npm install
+npm start
 
 Frontend runs on: http://localhost:5173
 
 ------------------------------------------------------------------------
 
-## 🔌 API Documentation
+##  API Documentation
 
 ### Course APIs
 
-GET /api/courses GET /api/courses/teacher GET
-/api/courses/enrolled-courses
+GET /api/courses GET /api/courses/teacher
+GET/api/courses/enrolled-courses
 
-POST /api/courses Form Data: - title - description - fees -
+POST /api/courses 
+Form Data: - title - description - fees -
 category_name - image
 
 POST /api/courses/enroll { "courseIds": \[1, 2, 3\] }
@@ -95,14 +103,13 @@ GET /api/courses/{id}/lessons POST /api/courses/{id}/lessons
 
 ------------------------------------------------------------------------
 
-## 🔐 Authentication Flow
+##  Authentication Flow
 
 User logs in → Spring Security validates → Principal injected → Username
 used in backend logic
-
 ------------------------------------------------------------------------
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 -   JWT authentication system
 -   Rating & review system
@@ -115,14 +122,14 @@ used in backend logic
 
 ------------------------------------------------------------------------
 
-## 👨‍💻 Author
+##  Author
 
 Built by Hnaung Thet Htar Wai
  Full Stack Java + React Developer
 
 ------------------------------------------------------------------------
 
-## ⭐ Project Goal
+##  Project Goal
 
 Demonstrates full-stack development, REST APIs, authentication, and
 real-world system design.
