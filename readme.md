@@ -76,7 +76,8 @@ Backend runs on: http://localhost:8080
 ### Frontend Setup
 
 cd frontend
-npm -v(11.13.0)
+node -v
+(v24.16.0)
 npm install
 npm run dev
 
