@@ -63,11 +63,19 @@ Udemy-clone/
 
 ##  How to Run This Project
 
+## Prerequisites
+
+- [Java JDK 25](https://jdk.java.net/25/)
+- [MySQL](https://dev.mysql.com/downloads/mysql/)
+
+
 ### Backend Setup
 
+ CREATE DATABASE  bootcamp16_udemy;
+
 cd backend
-mvn --version
-mvn spring-boot: run
+./mvnw spring-boot:run   # Mac/Linux
+mvnw.cmd spring-boot:run # Windows
 
 Backend runs on: http://localhost:8080
 
